@@ -1,0 +1,6 @@
+@CopilotProject_HostAddress = http://localhost:5207
+
+GET {{CopilotProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
